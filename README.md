@@ -11,7 +11,7 @@ An AI-powered assistant that uses real-time sensor data and textbook-based agric
 - 🤖 Uses **retrieval-augmented generation (RAG)** for grounded reasoning
 - 🧠 Powered by **Ollama + LLaMA 3**
 - 📝 Generates **natural language summaries and actionable insights**
-- 🔒 Runs **fully local** — no cloud, no data sharing
+- 🔒 Runs **fully local**, with no cloud and no data sharing
 - 🌐 Supports **Streamlit-based dashboard** for non-technical users
 
 ---
@@ -40,7 +40,7 @@ smartfarm/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/AgriEdge.git
+git clone https://github.com/myltiplex1/AgriEdge.git
 cd AgriEdge
 ```
 
@@ -85,6 +85,8 @@ data/docs/
 ```
 
 The system will automatically build a searchable vector index.
+
+The original setup used the *Basic Agriculture Student Handbook, Class X* published by the Central Board of Secondary Education (CBSE), India. It is not included here because of copyright. You can download it free from the [CBSE website](https://cbseacademic.nic.in/web_material/Curriculum/Vocational/2018/Basic%20Agriculture%20X%20(408).pdf) and place it in `data/docs/`.
 
 ---
 
